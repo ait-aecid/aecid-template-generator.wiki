@@ -96,7 +96,7 @@ The Messages log file mainly contains logs from the web application and the kern
 5. Feb 29 00:01:10 mail-0 HORDE: [nag] PHP ERROR: Declaration of Horde_Form_Type_country should be compatible with Horde_Form_Type_enum
 ```
 
-## Try it out: Run the incremental clustering tool on the Messages log file
+### Try it out: Run the incremental clustering tool on the Messages log file
 In comparison to the Exim Mainlog file, log lines are less affected by random variables such as IDs, allowing higher similarity thresholds. The default threshold value is therefore selected as ``st = 0.6``. Copy and review the configuration with:
 ```
 cp configs/cluster_config_messages.py cluster_config.py
